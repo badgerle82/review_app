@@ -66,7 +66,7 @@ class ContentProvider {
     interface PokeApi {
 
         @GET("pokemon")
-        suspend fun getPokemonList(
+        fun getPokemonList(
             @Query("limit") limit: Int,
             @Query("offset") offset: Int
         ): PokemonList
